@@ -1,0 +1,28 @@
+{
+  "name": "@extru/db",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    ".": "./src/client.ts"
+  },
+  "scripts": {
+    "clean": "git clean -xdf node_modules prisma/generated",
+    "generate": "bun with-env prisma generate",
+    "migrate": "bun with-env prisma migrate dev",
+    "studio": "bun with-env prisma studio",
+    "with-env": "dotenv -e ../../.env --"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.3.0",
+    "@prisma/client": "catalog:",
+    "@extru/env": "workspace:*",
+    "pg": "^8.18.0"
+  },
+  "devDependencies": {
+    "@extru/tsconfig": "workspace:*",
+    "@types/node": "catalog:",
+    "@types/pg": "^8.16.0",
+    "dotenv-cli": "catalog:",
+    "prisma": "^7.3.0"
+  }
+}

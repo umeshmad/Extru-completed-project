@@ -1,0 +1,91 @@
+apps\web\app\login\login-form.tsx:120:16 suppressions/unused ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Suppression comment has no effect. Remove the suppression or make sure you are suppressing the correct rule.
+  
+    118 Γöé             <p className="text-xs font-medium text-[oklch(0.50_0.01_250)]">
+    119 Γöé               Authorized access only. By continuing, you agree to our <br />
+  > 120 Γöé               {/* biome-ignore lint/a11y/useValidAnchor: placeholder links */}
+        Γöé                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    121 Γöé               <a
+    122 Γöé                 href="#"
+  
+
+apps\web\app\login\login-form.tsx:128:16 suppressions/unused ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Suppression comment has no effect. Remove the suppression or make sure you are suppressing the correct rule.
+  
+    126 Γöé               </a>{" "}
+    127 Γöé               and{" "}
+  > 128 Γöé               {/* biome-ignore lint/a11y/useValidAnchor: placeholder links */}
+        Γöé                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    129 Γöé               <a
+    130 Γöé                 href="#"
+  
+
+packages\ui\src\components\field.tsx:79:7 suppressions/unused ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Suppression comment has no effect. Remove the suppression or make sure you are suppressing the correct rule.
+  
+    77 Γöé   return (
+    78 Γöé     <div
+  > 79 Γöé       // biome-ignore lint/a11y/useSemanticElements: generic field component
+       Γöé       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    80 Γöé       role="group"
+    81 Γöé       data-slot="field"
+  
+
+apps\web\app\login\login-form.tsx:122:17 lint/a11y/useValidAnchor ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Provide a valid value for the attribute href.
+  
+    120 Γöé               {/* biome-ignore lint/a11y/useValidAnchor: placeholder links */}
+    121 Γöé               <a
+  > 122 Γöé                 href="#"
+        Γöé                 ^^^^^^^^
+    123 Γöé                 className="underline decoration-[oklch(0.70_0.15_250/0.3)] transition-colors hover:text-cyan-400"
+    124 Γöé               >
+  
+  i The href attribute should be a valid a URL
+  
+Checked 70 files in 74ms. No fixes applied.
+Found 3 errors.
+Found 3 warnings.
+  i Check this thorough explanation to better understand the context.
+  
+
+apps\web\app\login\login-form.tsx:130:17 lint/a11y/useValidAnchor ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Provide a valid value for the attribute href.
+  
+    128 Γöé               {/* biome-ignore lint/a11y/useValidAnchor: placeholder links */}
+    129 Γöé               <a
+  > 130 Γöé                 href="#"
+        Γöé                 ^^^^^^^^
+    131 Γöé                 className="underline decoration-[oklch(0.70_0.15_250/0.3)] transition-colors hover:text-cyan-400"
+    132 Γöé               >
+  
+  i The href attribute should be a valid a URL
+  
+  i Check this thorough explanation to better understand the context.
+  
+
+packages\ui\src\components\field.tsx:80:7 lint/a11y/useSemanticElements ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù The elements with this role can be changed to the following elements:
+    <fieldset>
+  
+    78 Γöé     <div
+    79 Γöé       // biome-ignore lint/a11y/useSemanticElements: generic field component
+  > 80 Γöé       role="group"
+       Γöé       ^^^^^^^^^^^^
+    81 Γöé       data-slot="field"
+    82 Γöé       data-orientation={orientation}
+  
+  i For examples and more information, see WAI-ARIA Roles
+  
+
+check ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Some errors were emitted while running checks.
+  
+

@@ -1,0 +1,14 @@
+{
+  "extends": "../../tooling/tsconfig/base.json",
+  "compilerOptions": {
+    "moduleResolution": "bundler",
+    "module": "esnext",
+    "target": "esnext",
+    "types": ["bun-types"],
+    "paths": {
+      "@extru/db": ["../../packages/db/src/client.ts"],
+      "@extru/env": ["../../packages/env/src/index.ts"]
+    }
+  },
+  "include": ["src"]
+}

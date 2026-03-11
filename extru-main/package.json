@@ -1,0 +1,50 @@
+{
+  "name": "extru",
+  "private": true,
+  "scripts": {
+    "clean": "git clean -xdf node_modules",
+    "clean:workspaces": "turbo run clean",
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "biome check .",
+    "format": "biome check . --write",
+    "db:generate": "bun run -F @extru/db generate",
+    "db:migrate": "bun run -F @extru/db migrate",
+    "db:studio": "bun run -F @extru/db studio",
+      "docs:dev": "bun run -F @extru/docs dev",
+    "docs:build": "bun run -F @extru/docs build",
+    "postinstall": "bun run db:generate || true"
+  },
+  "packageManager": "bun@1.3.4",
+  "engines": {
+    "node": ">=18"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "tooling/*",
+    "vertual-device"
+  ],
+  "catalog": {
+    "@prisma/client": "^7.3.0",
+    "@trpc/server": "^11.9.0",
+    "@types/node": "^25.2.1",
+    "@types/react": "^19.2.13",
+    "dotenv-cli": "^11.0.0",
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "superjson": "^2.2.6",
+    "react-dom": "^19.2.4",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.14",
+    "turbo": "^2.8.12",
+    "typescript": "catalog:"
+  },
+  "overrides": {
+    "@types/node": "catalog:"
+  }
+}

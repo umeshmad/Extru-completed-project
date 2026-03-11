@@ -1,0 +1,26 @@
+{
+  "name": "@extru/auth",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts",
+    "./client": "./src/auth-client.ts"
+  },
+  "scripts": {
+    "clean": "git clean -xdf node_modules",
+    "generate": "dotenv -e ../../.env.local -- bun x @better-auth/cli generate --config src/auth.ts --output ../db/prisma/schema.prisma",
+    "info": "dotenv -e ../../.env.local -- bun x @better-auth/cli info --config src/auth.ts"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.3.0",
+    "@extru/db": "workspace:*",
+    "@extru/env": "workspace:*",
+    "better-auth": "^1.4.18",
+    "next": "catalog:"
+  },
+  "devDependencies": {
+    "@extru/tsconfig": "workspace:*",
+    "@types/node": "catalog:",
+    "dotenv-cli": "catalog:"
+  }
+}

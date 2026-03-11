@@ -1,0 +1,463 @@
+apps\web\app\login\login-form.tsx:115:16 suppressions/unused ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Suppression comment has no effect. Remove the suppression or make sure you are suppressing the correct rule.
+  
+    113 Γöé             <p className="text-xs font-medium text-[oklch(0.50_0.01_250)]">
+    114 Γöé               Authorized access only. By continuing, you agree to our <br />
+  > 115 Γöé               {/* biome-ignore lint/a11y/useValidAnchor: placeholder links */}
+        Γöé                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    116 Γöé               <a
+    117 Γöé                 href="#"
+  
+
+apps\web\app\login\login-form.tsx:123:16 suppressions/unused ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Suppression comment has no effect. Remove the suppression or make sure you are suppressing the correct rule.
+  
+    121 Γöé               </a>{" "}
+    122 Γöé               and{" "}
+  > 123 Γöé               {/* biome-ignore lint/a11y/useValidAnchor: placeholder links */}
+        Γöé                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    124 Γöé               <a
+    125 Γöé                 href="#"
+  
+
+packages\ui\src\components\field.tsx:79:7 suppressions/unused ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Suppression comment has no effect. Remove the suppression or make sure you are suppressing the correct rule.
+  
+    77 Γöé   return (
+    78 Γöé     <div
+  > 79 Γöé       // biome-ignore lint/a11y/useSemanticElements: generic field component
+       Γöé       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    80 Γöé       role="group"
+    81 Γöé       data-slot="field"
+  
+
+apps\mqtt-server\scripts\simulate-device.ts format ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Formatter would have printed the following content:
+  
+     9  9 Γöé   
+    10 10 Γöé   async function main() {
+    11    Γöé - ┬╖┬╖┬╖┬╖console.log(
+    12    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖`[${SERIAL}]┬╖Initialized.┬╖Waiting┬╖for┬╖server┬╖registration┬╖check...`,
+    13    Γöé - ┬╖┬╖┬╖┬╖);
+       11 Γöé + ┬╖┬╖console.log(
+       12 Γöé + ┬╖┬╖┬╖┬╖`[${SERIAL}]┬╖Initialized.┬╖Waiting┬╖for┬╖server┬╖registration┬╖check...`,
+       13 Γöé + ┬╖┬╖);
+    14 14 Γöé   
+    15    Γöé - ┬╖┬╖┬╖┬╖const┬╖client┬╖=┬╖mqtt.connect(env.MQTT_URL);
+       15 Γöé + ┬╖┬╖const┬╖client┬╖=┬╖mqtt.connect(env.MQTT_URL);
+    16 16 Γöé   
+    17    Γöé - ┬╖┬╖┬╖┬╖client.on("connect",┬╖()┬╖=>┬╖{
+    18    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Connected┬╖to┬╖MQTT┬╖broker.`);
+       17 Γöé + ┬╖┬╖client.on("connect",┬╖()┬╖=>┬╖{
+       18 Γöé + ┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Connected┬╖to┬╖MQTT┬╖broker.`);
+    19 19 Γöé   
+    20    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖//┬╖Subscribe┬╖to┬╖control┬╖topic┬╖to┬╖receive┬╖registration┬╖status┬╖/┬╖commands
+    21    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖client.subscribe(`device/${SERIAL}/control`,┬╖(err)┬╖=>┬╖{
+    22    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖if┬╖(!err)┬╖console.log(`[${SERIAL}]┬╖Subscribed┬╖to┬╖control┬╖topic`);
+    23    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖});
+       20 Γöé + ┬╖┬╖┬╖┬╖//┬╖Subscribe┬╖to┬╖control┬╖topic┬╖to┬╖receive┬╖registration┬╖status┬╖/┬╖commands
+       21 Γöé + ┬╖┬╖┬╖┬╖client.subscribe(`device/${SERIAL}/control`,┬╖(err)┬╖=>┬╖{
+       22 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖if┬╖(!err)┬╖console.log(`[${SERIAL}]┬╖Subscribed┬╖to┬╖control┬╖topic`);
+       23 Γöé + ┬╖┬╖┬╖┬╖});
+    24 24 Γöé   
+    25    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖//┬╖Announce┬╖online┬╖-┬╖this┬╖triggers┬╖the┬╖server-side┬╖registration┬╖check┬╖(handshake)
+    26    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖client.publish(`device/${SERIAL}/status`,┬╖"online");
+    27    Γöé - ┬╖┬╖┬╖┬╖});
+       25 Γöé + ┬╖┬╖┬╖┬╖//┬╖Announce┬╖online┬╖-┬╖this┬╖triggers┬╖the┬╖server-side┬╖registration┬╖check┬╖(handshake)
+       26 Γöé + ┬╖┬╖┬╖┬╖client.publish(`device/${SERIAL}/status`,┬╖"online");
+       27 Γöé + ┬╖┬╖});
+    28 28 Γöé   
+    29    Γöé - ┬╖┬╖┬╖┬╖client.on("message",┬╖(topic,┬╖message)┬╖=>┬╖{
+    30    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖if┬╖(topic┬╖===┬╖`device/${SERIAL}/control`)┬╖{
+    31    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖try┬╖{
+    32    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖const┬╖cmd┬╖=┬╖JSON.parse(message.toString());
+    33    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖[CONTROL]┬╖Received┬╖command:`,┬╖cmd);
+       29 Γöé + ┬╖┬╖client.on("message",┬╖(topic,┬╖message)┬╖=>┬╖{
+       30 Γöé + ┬╖┬╖┬╖┬╖if┬╖(topic┬╖===┬╖`device/${SERIAL}/control`)┬╖{
+       31 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖try┬╖{
+       32 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖const┬╖cmd┬╖=┬╖JSON.parse(message.toString());
+       33 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖[CONTROL]┬╖Received┬╖command:`,┬╖cmd);
+    34 34 Γöé   
+    35    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖if┬╖(cmd.action┬╖===┬╖"stop"┬╖&&┬╖cmd.reason┬╖===┬╖"unregistered")┬╖{
+    36    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.error(
+    37    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖`[${SERIAL}]┬╖!!!┬╖Server┬╖rejected┬╖telemetry:┬╖Device┬╖is┬╖not┬╖registered┬╖!!!`,
+    38    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖);
+    39    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖isLocallyRegistered┬╖=┬╖false;
+    40    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖stopTelemetry();
+    41    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}┬╖else┬╖if┬╖(cmd.action┬╖===┬╖"start")┬╖{
+    42    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(
+    43    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖`[${SERIAL}]┬╖Registration┬╖confirmed.┬╖Resuming┬╖telemetry.`,
+    44    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖);
+    45    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖isLocallyRegistered┬╖=┬╖true;
+    46    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖startTelemetry(client);
+    47    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}
+    48    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}┬╖catch┬╖(e)┬╖{
+    49    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.error(`[${SERIAL}]┬╖Error┬╖parsing┬╖control┬╖message`,┬╖e);
+    50    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}
+    51    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}
+    52    Γöé - ┬╖┬╖┬╖┬╖});
+       35 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖if┬╖(cmd.action┬╖===┬╖"stop"┬╖&&┬╖cmd.reason┬╖===┬╖"unregistered")┬╖{
+       36 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.error(
+       37 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖`[${SERIAL}]┬╖!!!┬╖Server┬╖rejected┬╖telemetry:┬╖Device┬╖is┬╖not┬╖registered┬╖!!!`,
+       38 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖);
+       39 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖isLocallyRegistered┬╖=┬╖false;
+       40 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖stopTelemetry();
+       41 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}┬╖else┬╖if┬╖(cmd.action┬╖===┬╖"start")┬╖{
+       42 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(
+       43 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖`[${SERIAL}]┬╖Registration┬╖confirmed.┬╖Resuming┬╖telemetry.`,
+       44 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖);
+       45 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖isLocallyRegistered┬╖=┬╖true;
+       46 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖startTelemetry(client);
+       47 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}
+       48 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖}┬╖catch┬╖(e)┬╖{
+       49 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.error(`[${SERIAL}]┬╖Error┬╖parsing┬╖control┬╖message`,┬╖e);
+       50 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖}
+       51 Γöé + ┬╖┬╖┬╖┬╖}
+       52 Γöé + ┬╖┬╖});
+    53 53 Γöé   
+    54    Γöé - ┬╖┬╖┬╖┬╖client.on("error",┬╖(err)┬╖=>┬╖{
+    55    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.error(`[${SERIAL}]┬╖MQTT┬╖Error:`,┬╖err);
+    56    Γöé - ┬╖┬╖┬╖┬╖});
+       54 Γöé + ┬╖┬╖client.on("error",┬╖(err)┬╖=>┬╖{
+       55 Γöé + ┬╖┬╖┬╖┬╖console.error(`[${SERIAL}]┬╖MQTT┬╖Error:`,┬╖err);
+       56 Γöé + ┬╖┬╖});
+    57 57 Γöé   }
+    58 58 Γöé   
+    59 59 Γöé   function startTelemetry(client: mqtt.MqttClient) {
+    60    Γöé - ┬╖┬╖┬╖┬╖if┬╖(telemetryInterval┬╖||┬╖!isLocallyRegistered)┬╖return;
+       60 Γöé + ┬╖┬╖if┬╖(telemetryInterval┬╖||┬╖!isLocallyRegistered)┬╖return;
+    61 61 Γöé   
+    62    Γöé - ┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Starting┬╖telemetry┬╖stream...`);
+    63    Γöé - ┬╖┬╖┬╖┬╖telemetryInterval┬╖=┬╖setInterval(()┬╖=>┬╖{
+    64    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖const┬╖voltage┬╖=┬╖220┬╖+┬╖(Math.random()┬╖*┬╖5┬╖-┬╖2.5);
+    65    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖const┬╖current┬╖=┬╖5┬╖+┬╖(Math.random()┬╖*┬╖2┬╖-┬╖1);
+    66    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖const┬╖power┬╖=┬╖voltage┬╖*┬╖current;
+    67    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖const┬╖energy┬╖=┬╖100┬╖+┬╖Math.random();
+       62 Γöé + ┬╖┬╖console.log(`[${SERIAL}]┬╖Starting┬╖telemetry┬╖stream...`);
+       63 Γöé + ┬╖┬╖telemetryInterval┬╖=┬╖setInterval(()┬╖=>┬╖{
+       64 Γöé + ┬╖┬╖┬╖┬╖const┬╖voltage┬╖=┬╖220┬╖+┬╖(Math.random()┬╖*┬╖5┬╖-┬╖2.5);
+       65 Γöé + ┬╖┬╖┬╖┬╖const┬╖current┬╖=┬╖5┬╖+┬╖(Math.random()┬╖*┬╖2┬╖-┬╖1);
+       66 Γöé + ┬╖┬╖┬╖┬╖const┬╖power┬╖=┬╖voltage┬╖*┬╖current;
+       67 Γöé + ┬╖┬╖┬╖┬╖const┬╖energy┬╖=┬╖100┬╖+┬╖Math.random();
+    68 68 Γöé   
+    69    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖const┬╖payload┬╖=┬╖JSON.stringify({
+    70    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖voltage:┬╖parseFloat(voltage.toFixed(2)),
+    71    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖current:┬╖parseFloat(current.toFixed(2)),
+    72    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖power:┬╖parseFloat(power.toFixed(2)),
+    73    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖energy:┬╖parseFloat(energy.toFixed(3)),
+    74    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖});
+       69 Γöé + ┬╖┬╖┬╖┬╖const┬╖payload┬╖=┬╖JSON.stringify({
+       70 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖voltage:┬╖parseFloat(voltage.toFixed(2)),
+       71 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖current:┬╖parseFloat(current.toFixed(2)),
+       72 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖power:┬╖parseFloat(power.toFixed(2)),
+       73 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖energy:┬╖parseFloat(energy.toFixed(3)),
+       74 Γöé + ┬╖┬╖┬╖┬╖});
+    75 75 Γöé   
+    76    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖[TELEMETRY]┬╖Sending:`,┬╖payload);
+    77    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖client.publish(`device/${SERIAL}/telemetry`,┬╖payload);
+    78    Γöé - ┬╖┬╖┬╖┬╖},┬╖2000);
+       76 Γöé + ┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖[TELEMETRY]┬╖Sending:`,┬╖payload);
+       77 Γöé + ┬╖┬╖┬╖┬╖client.publish(`device/${SERIAL}/telemetry`,┬╖payload);
+       78 Γöé + ┬╖┬╖},┬╖2000);
+    79 79 Γöé   }
+    80 80 Γöé   
+    81 81 Γöé   function stopTelemetry() {
+    82    Γöé - ┬╖┬╖┬╖┬╖if┬╖(telemetryInterval)┬╖{
+    83    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖clearInterval(telemetryInterval);
+    84    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖telemetryInterval┬╖=┬╖null;
+    85    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Telemetry┬╖stream┬╖stopped.`);
+    86    Γöé - ┬╖┬╖┬╖┬╖}
+       82 Γöé + ┬╖┬╖if┬╖(telemetryInterval)┬╖{
+       83 Γöé + ┬╖┬╖┬╖┬╖clearInterval(telemetryInterval);
+       84 Γöé + ┬╖┬╖┬╖┬╖telemetryInterval┬╖=┬╖null;
+       85 Γöé + ┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Telemetry┬╖stream┬╖stopped.`);
+       86 Γöé + ┬╖┬╖}
+    87 87 Γöé   }
+    88 88 Γöé   
+    89 89 Γöé   main().catch((err) => {
+    90    Γöé - ┬╖┬╖┬╖┬╖console.error("Simulation┬╖error:",┬╖err);
+    91    Γöé - ┬╖┬╖┬╖┬╖process.exit(1);
+       90 Γöé + ┬╖┬╖console.error("Simulation┬╖error:",┬╖err);
+       91 Γöé + ┬╖┬╖process.exit(1);
+    92 92 Γöé   });
+    93 93 Γöé   
+  
+
+apps\mqtt-server\scripts\simulate-unregistered.ts format ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Formatter would have printed the following content:
+  
+     8  8 Γöé   
+     9  9 Γöé   async function main() {
+    10    Γöé - ┬╖┬╖┬╖┬╖console.log(
+    11    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖`[${SERIAL}]┬╖Initialized.┬╖Waiting┬╖for┬╖server┬╖registration┬╖check...`,
+    12    Γöé - ┬╖┬╖┬╖┬╖);
+       10 Γöé + ┬╖┬╖console.log(
+       11 Γöé + ┬╖┬╖┬╖┬╖`[${SERIAL}]┬╖Initialized.┬╖Waiting┬╖for┬╖server┬╖registration┬╖check...`,
+       12 Γöé + ┬╖┬╖);
+    13 13 Γöé   
+    14    Γöé - ┬╖┬╖┬╖┬╖const┬╖client┬╖=┬╖mqtt.connect(env.MQTT_URL);
+       14 Γöé + ┬╖┬╖const┬╖client┬╖=┬╖mqtt.connect(env.MQTT_URL);
+    15 15 Γöé   
+    16    Γöé - ┬╖┬╖┬╖┬╖client.on("connect",┬╖()┬╖=>┬╖{
+    17    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Connected┬╖to┬╖MQTT┬╖broker.`);
+       16 Γöé + ┬╖┬╖client.on("connect",┬╖()┬╖=>┬╖{
+       17 Γöé + ┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Connected┬╖to┬╖MQTT┬╖broker.`);
+    18 18 Γöé   
+    19    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖//┬╖Subscribe┬╖to┬╖control┬╖topic┬╖to┬╖see┬╖server┬╖rejections
+    20    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖client.subscribe(`device/${SERIAL}/control`,┬╖(err)┬╖=>┬╖{
+    21    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖if┬╖(!err)┬╖console.log(`[${SERIAL}]┬╖Subscribed┬╖to┬╖control┬╖topic`);
+    22    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖});
+       19 Γöé + ┬╖┬╖┬╖┬╖//┬╖Subscribe┬╖to┬╖control┬╖topic┬╖to┬╖see┬╖server┬╖rejections
+       20 Γöé + ┬╖┬╖┬╖┬╖client.subscribe(`device/${SERIAL}/control`,┬╖(err)┬╖=>┬╖{
+       21 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖if┬╖(!err)┬╖console.log(`[${SERIAL}]┬╖Subscribed┬╖to┬╖control┬╖topic`);
+       22 Γöé + ┬╖┬╖┬╖┬╖});
+    23 23 Γöé   
+    24    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖//┬╖Announce┬╖online┬╖-┬╖triggers┬╖handshake
+    25    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖client.publish(`device/${SERIAL}/status`,┬╖"online");
+    26    Γöé - ┬╖┬╖┬╖┬╖});
+       24 Γöé + ┬╖┬╖┬╖┬╖//┬╖Announce┬╖online┬╖-┬╖triggers┬╖handshake
+       25 Γöé + ┬╖┬╖┬╖┬╖client.publish(`device/${SERIAL}/status`,┬╖"online");
+       26 Γöé + ┬╖┬╖});
+    27 27 Γöé   
+    28    Γöé - ┬╖┬╖┬╖┬╖client.on("message",┬╖(topic,┬╖message)┬╖=>┬╖{
+    29    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖if┬╖(topic┬╖===┬╖`device/${SERIAL}/control`)┬╖{
+    30    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖try┬╖{
+    31    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖const┬╖cmd┬╖=┬╖JSON.parse(message.toString());
+    32    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖[CONTROL]┬╖Received┬╖command:`,┬╖cmd);
+       28 Γöé + ┬╖┬╖client.on("message",┬╖(topic,┬╖message)┬╖=>┬╖{
+       29 Γöé + ┬╖┬╖┬╖┬╖if┬╖(topic┬╖===┬╖`device/${SERIAL}/control`)┬╖{
+       30 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖try┬╖{
+       31 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖const┬╖cmd┬╖=┬╖JSON.parse(message.toString());
+       32 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖[CONTROL]┬╖Received┬╖command:`,┬╖cmd);
+    33 33 Γöé   
+    34    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖if┬╖(cmd.action┬╖===┬╖"stop")┬╖{
+    35    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.error(
+    36    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖`[${SERIAL}]┬╖!!!┬╖Server┬╖rejected┬╖our┬╖handshake:┬╖${cmd.reason}┬╖!!!`,
+    37    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖);
+    38    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖isLocallyRegistered┬╖=┬╖false;
+    39    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖stopTelemetry();
+    40    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}┬╖else┬╖if┬╖(cmd.action┬╖===┬╖"start")┬╖{
+    41    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Handshake┬╖successful.┬╖Device┬╖authorized.`);
+    42    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖isLocallyRegistered┬╖=┬╖true;
+    43    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖startTelemetry(client);
+    44    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}
+    45    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}┬╖catch┬╖(e)┬╖{
+    46    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.error(`[${SERIAL}]┬╖Error┬╖parsing┬╖control┬╖message`,┬╖e);
+    47    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}
+    48    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}
+    49    Γöé - ┬╖┬╖┬╖┬╖});
+       34 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖if┬╖(cmd.action┬╖===┬╖"stop")┬╖{
+       35 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.error(
+       36 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖`[${SERIAL}]┬╖!!!┬╖Server┬╖rejected┬╖our┬╖handshake:┬╖${cmd.reason}┬╖!!!`,
+       37 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖);
+       38 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖isLocallyRegistered┬╖=┬╖false;
+       39 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖stopTelemetry();
+       40 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}┬╖else┬╖if┬╖(cmd.action┬╖===┬╖"start")┬╖{
+       41 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Handshake┬╖successful.┬╖Device┬╖authorized.`);
+       42 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖isLocallyRegistered┬╖=┬╖true;
+       43 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖startTelemetry(client);
+       44 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖}
+       45 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖}┬╖catch┬╖(e)┬╖{
+       46 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.error(`[${SERIAL}]┬╖Error┬╖parsing┬╖control┬╖message`,┬╖e);
+       47 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖}
+       48 Γöé + ┬╖┬╖┬╖┬╖}
+       49 Γöé + ┬╖┬╖});
+    50 50 Γöé   
+    51    Γöé - ┬╖┬╖┬╖┬╖client.on("error",┬╖(err)┬╖=>┬╖{
+    52    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.error(`[${SERIAL}]┬╖MQTT┬╖Error:`,┬╖err);
+    53    Γöé - ┬╖┬╖┬╖┬╖});
+       51 Γöé + ┬╖┬╖client.on("error",┬╖(err)┬╖=>┬╖{
+       52 Γöé + ┬╖┬╖┬╖┬╖console.error(`[${SERIAL}]┬╖MQTT┬╖Error:`,┬╖err);
+       53 Γöé + ┬╖┬╖});
+    54 54 Γöé   }
+    55 55 Γöé   
+    56 56 Γöé   function startTelemetry(client: mqtt.MqttClient) {
+    57    Γöé - ┬╖┬╖┬╖┬╖if┬╖(telemetryInterval┬╖||┬╖!isLocallyRegistered)┬╖return;
+       57 Γöé + ┬╖┬╖if┬╖(telemetryInterval┬╖||┬╖!isLocallyRegistered)┬╖return;
+    58 58 Γöé   
+    59    Γöé - ┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Starting┬╖telemetry┬╖stream...`);
+    60    Γöé - ┬╖┬╖┬╖┬╖telemetryInterval┬╖=┬╖setInterval(()┬╖=>┬╖{
+    61    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖const┬╖payload┬╖=┬╖JSON.stringify({
+    62    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖voltage:┬╖230,
+    63    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖current:┬╖1.5,
+    64    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖power:┬╖345,
+    65    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖energy:┬╖50.2,
+    66    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖});
+       59 Γöé + ┬╖┬╖console.log(`[${SERIAL}]┬╖Starting┬╖telemetry┬╖stream...`);
+       60 Γöé + ┬╖┬╖telemetryInterval┬╖=┬╖setInterval(()┬╖=>┬╖{
+       61 Γöé + ┬╖┬╖┬╖┬╖const┬╖payload┬╖=┬╖JSON.stringify({
+       62 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖voltage:┬╖230,
+       63 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖current:┬╖1.5,
+       64 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖power:┬╖345,
+       65 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖energy:┬╖50.2,
+       66 Γöé + ┬╖┬╖┬╖┬╖});
+    67 67 Γöé   
+    68    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖[TELEMETRY]┬╖Sending:`,┬╖payload);
+    69    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖client.publish(`device/${SERIAL}/telemetry`,┬╖payload);
+    70    Γöé - ┬╖┬╖┬╖┬╖},┬╖5000);
+       68 Γöé + ┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖[TELEMETRY]┬╖Sending:`,┬╖payload);
+       69 Γöé + ┬╖┬╖┬╖┬╖client.publish(`device/${SERIAL}/telemetry`,┬╖payload);
+       70 Γöé + ┬╖┬╖},┬╖5000);
+    71 71 Γöé   }
+    72 72 Γöé   
+    73 73 Γöé   function stopTelemetry() {
+    74    Γöé - ┬╖┬╖┬╖┬╖if┬╖(telemetryInterval)┬╖{
+    75    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖clearInterval(telemetryInterval);
+    76    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖telemetryInterval┬╖=┬╖null;
+    77    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Telemetry┬╖stream┬╖stopped.`);
+    78    Γöé - ┬╖┬╖┬╖┬╖}
+       74 Γöé + ┬╖┬╖if┬╖(telemetryInterval)┬╖{
+       75 Γöé + ┬╖┬╖┬╖┬╖clearInterval(telemetryInterval);
+       76 Γöé + ┬╖┬╖┬╖┬╖telemetryInterval┬╖=┬╖null;
+       77 Γöé + ┬╖┬╖┬╖┬╖console.log(`[${SERIAL}]┬╖Telemetry┬╖stream┬╖stopped.`);
+       78 Γöé + ┬╖┬╖}
+    79 79 Γöé   }
+    80 80 Γöé   
+    81 81 Γöé   main().catch((err) => {
+    82    Γöé - ┬╖┬╖┬╖┬╖console.error("Simulation┬╖error:",┬╖err);
+    83    Γöé - ┬╖┬╖┬╖┬╖process.exit(1);
+       82 Γöé + ┬╖┬╖console.error("Simulation┬╖error:",┬╖err);
+       83 Γöé + ┬╖┬╖process.exit(1);
+    84 84 Γöé   });
+    85 85 Γöé   
+  
+
+apps\web\app\devices\add\page.tsx format ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Formatter would have printed the following content:
+  
+     34  34 Γöé         setSuccess(true);
+     35  35 Γöé       } catch (err) {
+     36     Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖setError(err┬╖instanceof┬╖Error┬╖?┬╖err.message┬╖:┬╖"An┬╖unknown┬╖error┬╖occurred");
+         36 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖setError(
+         37 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖err┬╖instanceof┬╖Error┬╖?┬╖err.message┬╖:┬╖"An┬╖unknown┬╖error┬╖occurred",
+         38 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖);
+     37  39 Γöé       } finally {
+     38  40 Γöé         setLoading(false);
+    ┬╖┬╖┬╖┬╖┬╖┬╖┬╖ Γöé 
+    124 126 Γöé             <div className="space-y-6">
+    125 127 Γöé               <div className="space-y-2">
+    126     Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖<label┬╖htmlFor="serialNumber"┬╖className="text-[10px]┬╖font-bold┬╖uppercase┬╖tracking-[0.2em]┬╖text-[oklch(0.50_0.01_250)]┬╖ml-1">
+        128 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖<label
+        129 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖htmlFor="serialNumber"
+        130 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖className="text-[10px]┬╖font-bold┬╖uppercase┬╖tracking-[0.2em]┬╖text-[oklch(0.50_0.01_250)]┬╖ml-1"
+        131 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖>
+    127 132 Γöé                   Serial Identifier
+    128 133 Γöé                 </label>
+    ┬╖┬╖┬╖┬╖┬╖┬╖┬╖ Γöé 
+    139 144 Γöé   
+    140 145 Γöé               <div className="space-y-2">
+    141     Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖<label┬╖htmlFor="deviceName"┬╖className="text-[10px]┬╖font-bold┬╖uppercase┬╖tracking-[0.2em]┬╖text-[oklch(0.50_0.01_250)]┬╖ml-1">
+        146 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖<label
+        147 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖htmlFor="deviceName"
+        148 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖className="text-[10px]┬╖font-bold┬╖uppercase┬╖tracking-[0.2em]┬╖text-[oklch(0.50_0.01_250)]┬╖ml-1"
+        149 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖>
+    142 150 Γöé                   Display Nickname
+    143 151 Γöé                 </label>
+  
+
+apps\web\app\login\login-form.tsx:117:17 lint/a11y/useValidAnchor ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Provide a valid value for the attribute href.
+  
+    115 Γöé               {/* biome-ignore lint/a11y/useValidAnchor: placeholder links */}
+    116 Γöé               <a
+  > 117 Γöé                 href="#"
+        Γöé                 ^^^^^^^^
+    118 Γöé                 className="underline decoration-[oklch(0.70_0.15_250/0.3)] transition-colors hover:text-cyan-400"
+    119 Γöé               >
+  
+  i The href attribute should be a valid a URL
+  
+  i Check this thorough explanation to better understand the context.
+  
+
+apps\web\app\login\login-form.tsx:125:17 lint/a11y/useValidAnchor ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Provide a valid value for the attribute href.
+  
+    123 Γöé               {/* biome-ignore lint/a11y/useValidAnchor: placeholder links */}
+    124 Γöé               <a
+  > 125 Γöé                 href="#"
+        Γöé                 ^^^^^^^^
+    126 Γöé                 className="underline decoration-[oklch(0.70_0.15_250/0.3)] transition-colors hover:text-cyan-400"
+    127 Γöé               >
+  
+  i The href attribute should be a valid a URL
+  
+  i Check this thorough explanation to better understand the context.
+  
+
+apps\web\app\login\login-form.tsx format ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Formatter would have printed the following content:
+  
+     75  75 Γöé               >
+     76  76 Γöé                 <div className="flex items-center justify-center gap-4">
+     77     Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖<svg┬╖className="h-6┬╖w-6"┬╖viewBox="0┬╖0┬╖24┬╖24"┬╖role="img"┬╖aria-labelledby="google-logo-title">
+         77 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖<svg
+         78 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖className="h-6┬╖w-6"
+         79 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖viewBox="0┬╖0┬╖24┬╖24"
+         80 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖role="img"
+         81 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖aria-labelledby="google-logo-title"
+         82 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖>
+     78  83 Γöé                     <title id="google-logo-title">Google Logo</title>
+     79  84 Γöé                     <path
+  
+
+apps\web\app\login\page.tsx format ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Formatter would have printed the following content:
+  
+     5  5 Γöé   
+     6  6 Γöé   export default async function LoginPage() {
+     7    Γöé - ┬╖┬╖┬╖┬╖const┬╖session┬╖=┬╖await┬╖auth.api.getSession({
+     8    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖headers:┬╖await┬╖headers(),
+     9    Γöé - ┬╖┬╖┬╖┬╖});
+        7 Γöé + ┬╖┬╖const┬╖session┬╖=┬╖await┬╖auth.api.getSession({
+        8 Γöé + ┬╖┬╖┬╖┬╖headers:┬╖await┬╖headers(),
+        9 Γöé + ┬╖┬╖});
+    10 10 Γöé   
+    11    Γöé - ┬╖┬╖┬╖┬╖if┬╖(session)┬╖{
+    12    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖//┬╖biome-ignore┬╖lint/suspicious/noExplicitAny:┬╖Next.js┬╖Typed┬╖Routes
+    13    Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖redirect("/"┬╖as┬╖any);
+    14    Γöé - ┬╖┬╖┬╖┬╖}
+       11 Γöé + ┬╖┬╖if┬╖(session)┬╖{
+       12 Γöé + ┬╖┬╖┬╖┬╖//┬╖biome-ignore┬╖lint/suspicious/noExplicitAny:┬╖Next.js┬╖Typed┬╖Routes
+       13 Γöé + ┬╖┬╖┬╖┬╖redirect("/"┬╖as┬╖any);
+       14 Γöé + ┬╖┬╖}
+    15 15 Γöé   
+    16    Γöé - ┬╖┬╖┬╖┬╖return┬╖<LoginForm┬╖/>;
+       16 Γöé + ┬╖┬╖return┬╖<LoginForm┬╖/>;
+    17 17 Γöé   }
+    18 18 Γöé   
+  
+
+packages\ui\src\components\field.tsx:80:7 lint/a11y/useSemanticElements ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù The elements with this role can be changed to the following elements:
+    <fieldset>
+  
+    78 Γöé     <div
+    79 Γöé       // biome-ignore lint/a11y/useSemanticElements: generic field component
+  > 80 Γöé       role="group"
+       Γöé       ^^^^^^^^^^^^
+    81 Γöé       data-slot="field"
+    82 Γöé       data-orientation={orientation}
+  
+  i For examples and more information, see WAI-ARIA Roles
+  
+
+Checked 70 files in 85ms. No fixes applied.
+Found 8 errors.
+Found 3 warnings.
+check ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Some errors were emitted while running checks.
+  
+

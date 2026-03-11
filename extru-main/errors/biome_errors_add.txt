@@ -1,0 +1,87 @@
+apps\web\app\devices\add\page.tsx:35:19 lint/suspicious/noExplicitAny ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Unexpected any. Specify a different type.
+  
+    34 Γöé       setSuccess(true);
+  > 35 Γöé     } catch (err: any) {
+       Γöé                   ^^^
+    36 Γöé       setError(err.message);
+    37 Γöé     } finally {
+  
+  i any disables many type checking rules. Its use should be avoided.
+  
+
+apps\web\app\devices\add\page.tsx:85:26 lint/suspicious/noExplicitAny ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Unexpected any. Specify a different type.
+  
+    84 Γöé           <Link
+  > 85 Γöé             href={"/" as any}
+       Γöé                          ^^^
+    86 Γöé             className="text-cyan-400 font-mono text-xs uppercase tracking-[0.2em] hover:text-cyan-300 transition-colors"
+    87 Γöé           >
+  
+  i any disables many type checking rules. Its use should be avoided.
+  
+
+apps\web\app\devices\add\page.tsx:125:15 lint/a11y/noLabelWithoutControl ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù A form label must be associated with an input.
+  
+    123 Γöé           <div className="space-y-6">
+    124 Γöé             <div className="space-y-2">
+  > 125 Γöé               <label className="text-[10px] font-bold uppercase tracking-[0.2em] text-[oklch(0.50_0.01_250)] ml-1">
+        Γöé               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  > 126 Γöé                 Serial Identifier
+  > 127 Γöé               </label>
+        Γöé               ^^^^^^^^
+    128 Γöé               <input
+    129 Γöé                 required
+  
+  i Consider adding a `for` or `htmlFor` attribute to the label element or moving the input element to inside the label element.
+  
+
+apps\web\app\devices\add\page.tsx:139:15 lint/a11y/noLabelWithoutControl ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù A form label must be associated with an input.
+  
+    138 Γöé             <div className="space-y-2">
+  > 139 Γöé               <label className="text-[10px] font-bold uppercase tracking-[0.2em] text-[oklch(0.50_0.01_250)] ml-1">
+        Γöé               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  > 140 Γöé                 Display Nickname
+  > 141 Γöé               </label>
+        Γöé               ^^^^^^^^
+    142 Γöé               <input
+    143 Γöé                 required
+  
+  i Consider adding a `for` or `htmlFor` attribute to the label element or moving the input element to inside the label element.
+  
+
+apps\web\app\devices\add\page.tsx:158:13 lint/a11y/useButtonType ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Provide an explicit type prop for the button element.
+  
+    156 Γöé             )}
+    157 Γöé 
+  > 158 Γöé             <button
+        Γöé             ^^^^^^^
+  > 159 Γöé               disabled={loading}
+  > 160 Γöé               className="group relative flex w-full items-center justify-center gap-3 overflow-hidden rounded-2xl bg-white px-8 py-5 text-sm font-black uppercase tracking-widest text-black transition-all hover:bg-cyan-400 active:scale-[0.98] disabled:opacity-50"
+  > 161 Γöé             >
+        Γöé             ^
+    162 Γöé               {loading ? (
+    163 Γöé                 <Loader2 className="h-5 w-5 animate-spin" />
+  
+  i The default type of a button is submit, which causes the submission of a form when placed inside a `form` element. This is likely not the behaviour that you want inside a React application.
+  
+  i Allowed button types are: submit, button or reset
+  
+
+Checked 1 file in 11ms. No fixes applied.
+Found 3 errors.
+Found 2 warnings.
+lint ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Some errors were emitted while running checks.
+  
+

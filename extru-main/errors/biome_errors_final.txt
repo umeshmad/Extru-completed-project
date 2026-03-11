@@ -1,0 +1,215 @@
+apps\mqtt-server\scripts\simulate-device.ts:8:24 lint/suspicious/noExplicitAny ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Unexpected any. Specify a different type.
+  
+     7 Γöé let isLocallyRegistered = false; // Start unauthorized, wait for server handshake
+   > 8 Γöé let telemetryInterval: any = null;
+       Γöé                        ^^^
+     9 Γöé 
+    10 Γöé async function main() {
+  
+  i any disables many type checking rules. Its use should be avoided.
+  
+
+apps\mqtt-server\scripts\simulate-registration.ts:9:24 lint/suspicious/noExplicitAny ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Unexpected any. Specify a different type.
+  
+     8 Γöé let _isLocallyRegistered = false;
+   > 9 Γöé let telemetryInterval: any = null;
+       Γöé                        ^^^
+    10 Γöé 
+    11 Γöé async function main() {
+  
+  i any disables many type checking rules. Its use should be avoided.
+  
+
+apps\mqtt-server\scripts\simulate-unregistered.ts:7:24 lint/suspicious/noExplicitAny ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Unexpected any. Specify a different type.
+  
+    6 Γöé let isLocallyRegistered = false;
+  > 7 Γöé let telemetryInterval: any = null;
+      Γöé                        ^^^
+    8 Γöé 
+    9 Γöé async function main() {
+  
+  i any disables many type checking rules. Its use should be avoided.
+  
+
+apps\web\app\login\page.tsx:12:21 lint/suspicious/noExplicitAny ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Unexpected any. Specify a different type.
+  
+    11 Γöé   if (session) {
+  > 12 Γöé     redirect("/" as any);
+       Γöé                     ^^^
+    13 Γöé   }
+    14 Γöé 
+  
+  i any disables many type checking rules. Its use should be avoided.
+  
+
+apps\web\app\sign-out-button.tsx:15:35 lint/suspicious/noExplicitAny ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ! Unexpected any. Specify a different type.
+  
+    13 Γöé       fetchOptions: {
+    14 Γöé         onSuccess: () => {
+  > 15 Γöé           router.push("/login" as any);
+       Γöé                                   ^^^
+    16 Γöé           router.refresh();
+    17 Γöé         },
+  
+  i any disables many type checking rules. Its use should be avoided.
+  
+
+apps\web\app\devices\add\page.tsx format ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Formatter would have printed the following content:
+  
+     34  34 Γöé         setSuccess(true);
+     35  35 Γöé       } catch (err) {
+     36     Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖setError(err┬╖instanceof┬╖Error┬╖?┬╖err.message┬╖:┬╖"An┬╖unknown┬╖error┬╖occurred");
+         36 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖setError(
+         37 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖err┬╖instanceof┬╖Error┬╖?┬╖err.message┬╖:┬╖"An┬╖unknown┬╖error┬╖occurred",
+         38 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖);
+     37  39 Γöé       } finally {
+     38  40 Γöé         setLoading(false);
+    ┬╖┬╖┬╖┬╖┬╖┬╖┬╖ Γöé 
+    124 126 Γöé             <div className="space-y-6">
+    125 127 Γöé               <div className="space-y-2">
+    126     Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖<label┬╖htmlFor="serialNumber"┬╖className="text-[10px]┬╖font-bold┬╖uppercase┬╖tracking-[0.2em]┬╖text-[oklch(0.50_0.01_250)]┬╖ml-1">
+        128 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖<label
+        129 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖htmlFor="serialNumber"
+        130 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖className="text-[10px]┬╖font-bold┬╖uppercase┬╖tracking-[0.2em]┬╖text-[oklch(0.50_0.01_250)]┬╖ml-1"
+        131 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖>
+    127 132 Γöé                   Serial Identifier
+    128 133 Γöé                 </label>
+    ┬╖┬╖┬╖┬╖┬╖┬╖┬╖ Γöé 
+    139 144 Γöé   
+    140 145 Γöé               <div className="space-y-2">
+    141     Γöé - ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖<label┬╖htmlFor="deviceName"┬╖className="text-[10px]┬╖font-bold┬╖uppercase┬╖tracking-[0.2em]┬╖text-[oklch(0.50_0.01_250)]┬╖ml-1">
+        146 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖<label
+        147 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖htmlFor="deviceName"
+        148 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖className="text-[10px]┬╖font-bold┬╖uppercase┬╖tracking-[0.2em]┬╖text-[oklch(0.50_0.01_250)]┬╖ml-1"
+        149 Γöé + ┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖>
+    142 150 Γöé                   Display Nickname
+    143 151 Γöé                 </label>
+  
+
+apps\web\app\login\login-form.tsx:77:17 lint/a11y/noSvgWithoutTitle ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Alternative text title element cannot be empty
+  
+    75 Γöé             >
+    76 Γöé               <div className="flex items-center justify-center gap-4">
+  > 77 Γöé                 <svg className="h-6 w-6" viewBox="0 0 24 24">
+       Γöé                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    78 Γöé                   <path
+    79 Γöé                     d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+  
+  i For accessibility purposes, SVGs should have an alternative text, provided via title element. If the svg element has role="img", you should add the aria-label or aria-labelledby attribute.
+  
+
+apps\web\app\login\login-form.tsx:115:17 lint/a11y/useValidAnchor ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Provide a valid value for the attribute href.
+  
+    113 Γöé               Authorized access only. By continuing, you agree to our <br />
+    114 Γöé               <a
+  > 115 Γöé                 href="#"
+        Γöé                 ^^^^^^^^
+    116 Γöé                 className="underline decoration-[oklch(0.70_0.15_250/0.3)] transition-colors hover:text-cyan-400"
+    117 Γöé               >
+  
+  i The href attribute should be a valid a URL
+  
+  i Check this thorough explanation to better understand the context.
+  
+
+apps\web\app\login\login-form.tsx:122:17 lint/a11y/useValidAnchor ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Provide a valid value for the attribute href.
+  
+    120 Γöé               and{" "}
+    121 Γöé               <a
+  > 122 Γöé                 href="#"
+        Γöé                 ^^^^^^^^
+    123 Γöé                 className="underline decoration-[oklch(0.70_0.15_250/0.3)] transition-colors hover:text-cyan-400"
+    124 Γöé               >
+  
+  i The href attribute should be a valid a URL
+  
+  i Check this thorough explanation to better understand the context.
+  
+
+packages\ui\src\components\field.tsx:79:7 lint/a11y/useSemanticElements ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù The elements with this role can be changed to the following elements:
+    <fieldset>
+  
+    77 Γöé   return (
+    78 Γöé     <div
+  > 79 Γöé       role="group"
+       Γöé       ^^^^^^^^^^^^
+    80 Γöé       data-slot="field"
+    81 Γöé       data-orientation={orientation}
+  
+  i For examples and more information, see WAI-ARIA Roles
+  
+
+packages\ui\src\components\field.tsx:205:40 lint/suspicious/noArrayIndexKey ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Avoid using the index of an array as key property in an element.
+  
+    203 Γöé         {uniqueErrors.map(
+    204 Γöé           (error, index) =>
+  > 205 Γöé             error?.message && <li key={index}>{error.message}</li>,
+        Γöé                                        ^^^^^
+    206 Γöé         )}
+    207 Γöé       </ul>
+  
+  i This is the source of the key value.
+  
+    202 Γöé       <ul className="ml-4 flex list-disc flex-col gap-1">
+    203 Γöé         {uniqueErrors.map(
+  > 204 Γöé           (error, index) =>
+        Γöé                   ^^^^^
+    205 Γöé             error?.message && <li key={index}>{error.message}</li>,
+    206 Γöé         )}
+  
+  i The order of the items may change, and this also affects performances and component state.
+  
+  i Check the React documentation. 
+  
+
+packages\ui\src\components\label.tsx:9:5 lint/a11y/noLabelWithoutControl ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù A form label must be associated with an input.
+  
+     7 Γöé function Label({ className, ...props }: React.ComponentProps<"label">) {
+     8 Γöé   return (
+   > 9 Γöé     <label
+       Γöé     ^^^^^^
+  > 10 Γöé       data-slot="label"
+        ...
+  > 15 Γöé       {...props}
+  > 16 Γöé     />
+       Γöé     ^^
+    17 Γöé   );
+    18 Γöé }
+  
+  i Consider adding an accessible text content to the label element.
+  
+  i Consider adding a `for` or `htmlFor` attribute to the label element or moving the input element to inside the label element.
+  
+
+Checked 70 files in 73ms. No fixes applied.
+Found 7 errors.
+Found 5 warnings.
+check ΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü
+
+  ├ù Some errors were emitted while running checks.
+  
+

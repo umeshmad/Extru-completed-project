@@ -1,0 +1,9 @@
+$ next build
+Γû▓ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 4.7s
+  Running TypeScript ...
+Unexpected token "
+Next.js build worker exited with code: 1 and signal: null
+error: script "build" exited with code 1
